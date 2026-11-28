@@ -68,6 +68,6 @@ jobs:
         with:
           app-name: "func-gen13-step3-6251"
           package: release.zip
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_6E39C8EF777447588D6A7E8FE1C3C5C0 }}
+          publish-profile: ${{ AZUREAPPSERVICE_PUBLISHPROFILE_21437815F04242C59D9EA47B37557C9D }}
           sku: "flexconsumption"
           remote-build: true
