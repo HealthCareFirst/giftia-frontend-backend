@@ -67,6 +67,6 @@ jobs:
           package: release.zip
           # 前回のファイルを消してから置き直す（同じ名前・同じサイズのファイルが古いまま残り、古い画面が出続けたため）
           clean: true
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_6E39C8EF777447588D6A7E8FE1C3C5C0 }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_F4C2BFF0142547629CD2F5725AF96C33 }}
 
           
