@@ -32,7 +32,7 @@ jobs:
       # NEXT_PUBLIC_API_URL はビルドのときに画面のコードへ埋め込まれる（GitHub の Variables から読む）
       - name: npm install, build, and test
         env:
-          NEXT_PUBLIC_API_URL_2: ${{ vars.NEXT_PUBLIC_API_URL_2 }}
+          NEXT_PUBLIC_API_URL: ${{ vars.NEXT_PUBLIC_API_URL_2 }}
         run: |
           npm install
           npm run build --if-present
